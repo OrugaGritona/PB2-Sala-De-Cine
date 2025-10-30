@@ -9,6 +9,7 @@ out/
 bin/
 target/
 build/
+.settings/
 
 # Logs
 *.log
@@ -16,4 +17,9 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
+!.gitignore
+.vscode/
+!.project
+!.classpath
 

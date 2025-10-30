@@ -1,0 +1,19 @@
+# IntelliJ / Eclipse
+.idea/
+*.iml
+*.iws
+out/
+
+# Compilados Java
+*.class
+bin/
+target/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
